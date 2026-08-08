@@ -96,7 +96,7 @@ Usage: lint-staged [options]
 
 -h, --help                         display this help message
 -V, --version                      display the current version number
---all                              include all files tracked in Git instead of only staged (default: false). Implies "--no-stash".
+--all                              include all files tracked in Git instead of only staged (default: false). Implies "--no-stash" and "--allow-empty".
 --allow-empty                      allow empty commits when tasks revert all staged changes (default: false)
 -p, --concurrent <number|boolean>  the number of tasks to run concurrently, or false for serial (default: true)
 -c, --config [path]                path to configuration file, or - to read from stdin
